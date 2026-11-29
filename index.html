@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafePath | Smart Accessibility Navigation</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+<header>
+    <h1>SafePath</h1>
+    <p>Smart 3D Accessible Campus Navigation</p>
+</header>
+
+<main>
+    <section class="controls">
+        <h2>Navigation System</h2>
+
+        <label for="start">Starting Location</label>
+        <select id="start">
+            <option value="entrance">Main Entrance</option>
+            <option value="corridor">Main Corridor</option>
+            <option value="lab">Computer Laboratory</option>
+        </select>
+
+        <label for="destination">Destination</label>
+        <select id="destination">
+            <option value="lab">Computer Laboratory</option>
+            <option value="library">Library</option>
+            <option value="exit">Emergency Exit</option>
+            <option value="corridor">Main Corridor</option>
+        </select>
+
+        <button id="navigate">Find Accessible Route</button>
+        <button id="voice">Enable Audio Guidance</button>
+        <button id="location">Get My Location</button>
+
+        <p id="status">System ready.</p>
+        <p id="instructions" aria-live="polite">
+            Select your destination to begin.
+        </p>
+    </section>
+
+    <section class="simulation">
+        <h2>3D College Environment</h2>
+        <div id="scene"></div>
+    </section>
+</main>
+
+<footer>
+    <p>SafePath © 2026 | Accessible Campus Technology</p>
+</footer>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
