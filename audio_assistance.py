@@ -53,3 +53,4 @@ if __name__ == "__main__":
     )
 
     assistant.announce_exit("Exit A")
+    
