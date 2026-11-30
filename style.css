@@ -209,3 +209,416 @@ main {
     height: 520px;
     min-height: 520px;
 }
+/* SAFEPATH TEAM PRESENTATION */
+
+.team-presentation {
+    padding: 75px 7%;
+    background: #101827;
+    color: white;
+}
+
+.presentation-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.section-tag {
+    color: #55d6be;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.presentation-heading h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.presentation-heading p {
+    color: #aab8ca;
+    line-height: 1.8;
+}
+
+.member-container {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    gap: 18px;
+}
+
+.member-card {
+    background: #19283b;
+    border: 1px solid #34465d;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.member-card summary {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 23px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.member-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.member-number {
+    color: #55d6be;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.member-card summary strong {
+    display: block;
+    font-size: 17px;
+}
+
+.member-card summary small {
+    display: block;
+    margin-top: 7px;
+    color: #9aabc0;
+}
+
+.expand-icon {
+    margin-left: auto;
+    color: #55d6be;
+    font-size: 27px;
+    transition: 0.3s;
+}
+
+.member-card[open] .expand-icon {
+    transform: rotate(45deg);
+}
+
+.member-content {
+    padding: 10px 28px 30px;
+    border-top: 1px solid #34465d;
+    line-height: 1.8;
+    color: #d3dce8;
+}
+
+.member-content h3 {
+    color: #55d6be;
+    margin: 20px 0 12px;
+}
+
+.member-content h4 {
+    color: white;
+    margin-top: 23px;
+}
+
+.member-content p {
+    margin: 12px 0;
+}
+
+.member-content ul {
+    padding-left: 23px;
+}
+
+.member-content li {
+    margin: 7px 0;
+}
+
+.member-content blockquote {
+    margin-top: 12px;
+    padding: 20px;
+    background: #22364c;
+    border-left: 4px solid #55d6be;
+    border-radius: 8px;
+    color: #e2eaf3;
+    line-height: 1.9;
+}
+
+.presentation-footer {
+    text-align: center;
+    margin-top: 55px;
+}
+
+.presentation-footer h3 {
+    color: #55d6be;
+}
+
+.presentation-footer p {
+    color: #aab8ca;
+    margin-top: 10px;
+}
+
+@media(max-width:600px) {
+    .team-presentation {
+        padding: 50px 5%;
+    }
+
+    .presentation-heading h2 {
+        font-size: 27px;
+    }
+
+    .member-card summary {
+        padding: 17px;
+        gap: 12px;
+    }
+
+    .member-card summary strong {
+        font-size: 14px;
+    }
+
+    .member-content {
+        padding: 10px 17px 23px;
+    }
+}
+/* ==============================
+   SAFEPATH EMERGENCY PANEL
+============================== */
+
+#emergency-panel {
+    background: #101a2d;
+    color: #eef4ff;
+    padding: 30px;
+    margin: 30px auto;
+    width: 94%;
+    max-width: 1000px;
+    border: 1px solid #263750;
+    border-radius: 22px;
+    font-family: Arial, sans-serif;
+}
+
+.safe-header h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.group-label {
+    display: inline-block;
+    background: #12364f;
+    color: #53c9ff;
+    border: 1px solid #17658b;
+    padding: 12px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.safe-header p {
+    color: #aab9cc;
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+.emergency-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 28px 0 18px;
+}
+
+.emergency-controls button,
+#speakBtn {
+    padding: 14px 20px;
+    border-radius: 13px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.emergency-controls button:hover,
+#speakBtn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.2);
+}
+
+.fire-btn {
+    background: #492039;
+    color: #ff9eb8;
+    border: 1px solid #a83e68;
+}
+
+.earthquake-btn {
+    background: #45351d;
+    color: #ffdc65;
+    border: 1px solid #a77a29;
+}
+
+.clear-btn {
+    background: #202f43;
+    color: #a8f2d9;
+    border: 1px solid #50657e;
+}
+
+.emergency-status {
+    padding: 15px;
+    margin: 15px 0 25px;
+    border-radius: 12px;
+    background: #123d32;
+    color: #73f0bb;
+    font-weight: bold;
+}
+
+.emergency-status.danger {
+    background: #4b202b;
+    color: #ff9eac;
+}
+
+.emergency-status.warning {
+    background: #49391b;
+    color: #ffdc76;
+}
+
+.evacuation-container {
+    padding: 20px;
+    border: 1px solid #263750;
+    border-radius: 20px;
+}
+
+.section-heading {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-heading span {
+    background: #263750;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.person-card {
+    padding: 22px;
+    margin: 18px 0;
+    border-radius: 18px;
+    background: #122139;
+    line-height: 1.8;
+}
+
+.person-card h2 {
+    margin-bottom: 18px;
+}
+
+.cyan-card {
+    border: 2px solid #168bb7;
+}
+
+.cyan-card h2 {
+    color: #64d5ff;
+}
+
+.gold-card {
+    border: 2px solid #a77b29;
+}
+
+.gold-card h2 {
+    color: #ffda68;
+}
+
+.person-card label {
+    display: block;
+    color: #aab9cc;
+    margin: 12px 0 6px;
+}
+
+.person-card select {
+    width: 100%;
+    padding: 13px;
+    background: #101a2d;
+    color: white;
+    border: 1px solid #52647e;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.person-card p {
+    margin-top: 10px;
+    color: #b9c8dc;
+}
+
+.person-card strong {
+    color: #52e0b2;
+}
+
+#route1, #route2 {
+    color: #52e0b2;
+    font-weight: bold;
+}
+
+.assistance-box {
+    background: #142b40;
+    border: 1px solid #28739a;
+    padding: 22px;
+    border-radius: 17px;
+    margin-top: 25px;
+}
+
+.assistance-box h2 {
+    color: #69d4ff;
+    margin-bottom: 12px;
+}
+
+.assistance-box p {
+    line-height: 1.7;
+    color: #d0dceb;
+}
+
+#speakBtn {
+    background: #14547a;
+    border: 1px solid #328bb6;
+    color: white;
+    margin-top: 16px;
+}
+
+@media(max-width: 600px) {
+    #emergency-panel {
+        padding: 18px;
+        width: 96%;
+    }
+
+    .safe-header h1 {
+        font-size: 26px;
+    }
+
+    .emergency-controls button {
+        width: 100%;
+    }
+
+    .evacuation-container {
+        padding: 12px;
+    }
+
+    .person-card {
+        padding: 15px;
+    }
+}
+/* ===== SAFEPATH SIMULATOR ===== */
+.sp button{width:auto;margin:0;padding:11px 14px;background:#1e293b;color:#e2e8f0;border:1px solid #334155;border-radius:10px;font-size:14px}
+.sp button:hover{background:#2b3a52}
+.sp select{width:100%;margin:0}
+.sp .emergency-controls button{padding:14px 20px}
+.sp .fire-btn{background:#492039;color:#ff9eb8;border:1px solid #a83e68}
+.sp .earthquake-btn{background:#45351d;color:#ffdc65;border:1px solid #a77a29}
+.sp .clear-btn{background:#202f43;color:#a8f2d9;border:1px solid #50657e}
+.sp #speakBtn{background:#14547a;border:1px solid #328bb6;margin-top:14px}
+.sp-card{background:#0f172a;border:1px solid #1e293b;border-radius:18px;padding:16px;margin-top:18px}
+.sp-card h3{margin:0 0 12px;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:#94a3b8;line-height:1.5}
+.sp-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.sp-row select{flex:1;min-width:120px}
+.sp .sp-go{background:#059669;border:0;font-weight:700;flex:1;padding:16px}
+.sp .sp-red{background:#3b0d1c;color:#ff9eb8;border-color:#7f1d3a}
+.sp .sp-purple{background:#7e22ce;border:0}
+.sp .sp-tool-on{outline:2px solid #f43f5e;background:#3f1d2e}
+.sp-tools{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sp-mono{font-family:monospace;color:#fbbf24}
+.sp-say{background:#020617;border:1px solid #1e293b;border-radius:12px;padding:14px;line-height:1.5}
+.sp-card canvas{width:100%;border-radius:10px;background:#020617;touch-action:manipulation;display:block}
+.sp-legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-size:13px}
+.sp-legend i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:6px;vertical-align:middle}
+.sp-tel{display:flex;gap:10px}
+.sp-tel div{flex:1;background:#020617;border-radius:12px;padding:12px;font-size:13px;line-height:1.6}
+.sp-t1{border:1px solid #0e7490;color:#38bdf8}
+.sp-t2{border:1px solid #a77b29;color:#facc15}
+.sp-log{font:12px monospace;color:#34d399;max-height:160px;overflow:auto;background:#020617;padding:10px;border-radius:12px;line-height:1.6}
+#spStrobeFlash{position:fixed;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:99999}
