@@ -622,3 +622,4 @@ main {
 .sp-t2{border:1px solid #a77b29;color:#facc15}
 .sp-log{font:12px monospace;color:#34d399;max-height:160px;overflow:auto;background:#020617;padding:10px;border-radius:12px;line-height:1.6}
 #spStrobeFlash{position:fixed;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:99999}
+
